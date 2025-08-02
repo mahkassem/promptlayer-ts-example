@@ -1,6 +1,7 @@
 import { config } from "dotenv";
 import BaseOpenAI from "openai";
 import { PromptLayer } from "promptlayer";
+import { runLangChainExamples } from "./langchain-example.js";
 
 config();
 
@@ -54,4 +55,16 @@ async function runToolBasedPrompt() {
   console.log("Function call output:", result);
 }
 
-runToolBasedPrompt().catch(console.error);
+async function main() {
+  console.log("🤖 PromptLayer TypeScript Examples\n");
+  
+  console.log("1. Running original OpenAI + PromptLayer example:");
+  await runToolBasedPrompt();
+  
+  console.log("\n" + "=".repeat(50) + "\n");
+  
+  console.log("2. Running LangChain + PromptLayer examples:");
+  await runLangChainExamples();
+}
+
+main().catch(console.error);
