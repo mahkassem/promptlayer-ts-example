@@ -1,0 +1,19 @@
+{
+  "name": "promptlayer-ts-example",
+  "version": "1.0.0",
+  "main": "src/index.ts",
+  "scripts": {
+    "start": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "dotenv": "^16.3.1",
+    "openai": "^4.33.0",
+    "promptlayer": "^1.0.41"
+  },
+  "devDependencies": {
+    "ts-node": "^10.9.1",
+    "tsx": "^4.20.3",
+    "typescript": "^5.2.2"
+  },
+  "type": "module"
+}
